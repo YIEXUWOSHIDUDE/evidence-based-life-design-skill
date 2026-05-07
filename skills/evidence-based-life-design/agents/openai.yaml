@@ -1,0 +1,7 @@
+interface:
+  display_name: "Evidence-Based Life Design"
+  short_description: "Research-grounded career and life design."
+  default_prompt: "Use $evidence-based-life-design to help me make a career or life-design decision."
+
+policy:
+  allow_implicit_invocation: true
